@@ -1,0 +1,44 @@
+name: FORK ONLY raw per-test coverage
+on:
+  workflow_dispatch:
+env:
+  OMP_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+permissions:
+  contents: read
+jobs:
+  cov:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v6
+      with:
+        python-version: '3.14'
+    - name: Install
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements-dev.txt pytest-cov
+        sudo sed -i 's/azure\.//' /etc/apt/sources.list
+        sudo apt update
+        sudo apt install -y libgoogle-perftools4t64
+        pip install --no-cache-dir torch==2.15.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+        pip install -r requirements.txt
+    - name: Every test, coverage per test case
+      env:
+        LD_PRELOAD: /usr/lib/x86_64-linux-gnu/libtcmalloc.so.4
+        COVERAGE_CORE: ctrace
+        COVERAGE_FILE: ${{ runner.temp }}/cov/.coverage
+        TIMEOUT: '600'
+      run: |
+        mkdir -p "$RUNNER_TEMP/cov"
+        python -m pytest -n 4 -q -p no:cacheprovider --cov=timm --cov-context=test --cov-report= --junitxml="$RUNNER_TEMP/cov/junit.xml" tests || true
+        ls -la "$RUNNER_TEMP/cov"
+        cd "$RUNNER_TEMP/cov" && python -m coverage combine --keep 2>/dev/null || true; ls -la; xz -T0 -6 .coverage
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+      if: always()
+      with:
+        name: rawcov
+        path: ${{ runner.temp }}/cov/
+        include-hidden-files: true
+        retention-days: 5
