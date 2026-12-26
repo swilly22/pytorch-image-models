@@ -1,0 +1,97 @@
+name: FORK ONLY sharded recording
+on:
+  workflow_dispatch:
+    inputs:
+      auryn:
+        description: Auryn version from PyPI
+        default: 1.9.11
+env:
+  OMP_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  AURYN_AUTO_INSTALL: 0
+  AURYN_EMBED: 0
+permissions:
+  contents: read
+jobs:
+  shard:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - {name: other, sel: '-k "not test_models"', jobs: 4}
+          - {name: base, sel: '-m base', jobs: 2}
+          - {name: forward, sel: '-m forward', jobs: 2}
+          - {name: backward, sel: '-m backward', jobs: 2}
+          - {name: cfg, sel: '-m "cfg and not cfg_nonstd"', jobs: 2}
+          - {name: cfg_nonstd, sel: '-m cfg_nonstd', jobs: 2}
+          - {name: torchscript, sel: '-m torchscript', jobs: 2}
+          - {name: features, sel: '-m features', jobs: 2}
+          - {name: fxforward, sel: '-m fxforward', jobs: 2}
+          - {name: fxbackward, sel: '-m fxbackward', jobs: 2}
+    name: shard ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v6
+      with:
+        python-version: '3.14'
+    - name: Install
+      run: |
+        pip install -r requirements-dev.txt pytest-cov
+        sudo sed -i 's/azure\.//' /etc/apt/sources.list
+        sudo apt update
+        sudo apt install -y libgoogle-perftools4t64
+        pip install --no-cache-dir torch==2.15.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+        pip install -r requirements.txt
+        pipx run uv venv -q -p 3.12 "$RUNNER_TEMP/av"
+        VIRTUAL_ENV="$RUNNER_TEMP/av" pipx run uv pip install -q "auryn-core[embedded]==${{ inputs.auryn }}" "auryn-python==${{ inputs.auryn }}"
+    - name: Record the shard
+      env:
+        LD_PRELOAD: /usr/lib/x86_64-linux-gnu/libtcmalloc.so.4
+        TIMEOUT: '600'
+        PYTEST_ADDOPTS: --forked ${{ matrix.sel }}
+        AURYN_HOME: ${{ runner.temp }}/ah
+      run: |
+        rm -f .auryn/tests.toml
+        "$RUNNER_TEMP/av/bin/auryn" coverage collect --path . --jobs ${{ matrix.jobs }} --save "$RUNNER_TEMP/shard-${{ matrix.name }}" 2>&1 | grep -v "coverage: " | tail -20
+        ls -la "$RUNNER_TEMP/shard-${{ matrix.name }}"
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+      with:
+        name: shard-${{ matrix.name }}
+        path: ${{ runner.temp }}/shard-${{ matrix.name }}
+        retention-days: 5
+  merge:
+    needs: shard
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v6
+      with:
+        python-version: '3.12'
+    - name: Install Auryn
+      run: |
+        pipx run uv venv -q -p 3.12 "$RUNNER_TEMP/av"
+        VIRTUAL_ENV="$RUNNER_TEMP/av" pipx run uv pip install -q "auryn-core[embedded]==${{ inputs.auryn }}" "auryn-python==${{ inputs.auryn }}"
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
+      with:
+        pattern: shard-*
+        path: ${{ runner.temp }}/shards
+    - name: Merge into one graph
+      env:
+        AURYN_HOME: ${{ runner.temp }}/ah
+        AURYN_GRAPH: swilly22__pytorch-image-models
+      run: |
+        rm -f .auryn/tests.toml
+        A="$RUNNER_TEMP/av/bin/auryn"
+        $A ingest repo . --ref "$(git rev-parse HEAD)" --project-name pytorch-image-models --deep off --trigger manual 2>&1 | tail -3
+        $A coverage collect --path . --merge "$RUNNER_TEMP/shards" 2>&1 | tail -10
+        $A stop || true
+        ls -la "$AURYN_HOME"
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+      with:
+        name: graph
+        path: ${{ runner.temp }}/ah
+        include-hidden-files: true
+        retention-days: 5
