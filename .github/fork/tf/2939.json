@@ -1,0 +1,196 @@
+{
+  "tests": {
+    "tests/test_data.py::test_hfds_sliced_imagefolder_split": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_hf_dataset_preserves_local_path_case": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_create_reader_preserves_tfds_name_case": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_torch_dataset_name_case_insensitive": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_rand_bbox_minmax_can_reach_bottom_right_border": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_naflex_eval_patchify_can_preserve_spatial_patch_dimensions": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_naflex_no_aug_train_fits_seq_len_without_erasing": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "timm/data/naflex_loader.py:36 outside any function, read by its functions",
+      "timm/data/naflex_loader.py:36 in a function's header, run at import",
+      "covers __init__"
+    ],
+    "tests/test_data.py::test_create_loader_disables_persistent_workers_without_workers": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_multi_epochs_loader_follows_sampler_epoch": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_create_naflex_loader_disables_persistent_workers_without_workers": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "timm/data/naflex_loader.py:36 outside any function, read by its functions",
+      "timm/data/naflex_loader.py:36 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_auto_augment_factory_accepts_default_none_hparams": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_rand_augment_inc_flag_respects_zero": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_augmix_blended_flag_respects_zero": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_augmix_basic_mixes_non_square_and_single_band_images": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_eval_transform_center_crop_uses_requested_interpolation": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_create_naflex_loader_grayscale": [
+      "tests/test_data.py:134 outside any function",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "timm/data/naflex_loader.py:36 outside any function, read by its functions",
+      "timm/data/naflex_loader.py:36 in a function's header, run at import",
+      "covers __init__",
+      "changed test"
+    ],
+    "tests/test_data.py::test_prefetch_loader_consumer_lifetime": [
+      "tests/test_data.py:134 in a function's header, run at import",
+      "tests/test_data.py:134 in a function's header, run at import",
+      "skipped when recorded"
+    ],
+    "tests/test_layers.py::test_patch_embed_interpolator_cache_survives_autocast": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hfds_split_expression_uses_loaded_sample_count": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multilabel_readers_and_loader": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hfids_more_workers_than_shards_fails_fast_when_training": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multilabel_class_map": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multi_field_binary_targets": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_sequence_of_dicts_path_yields_label_list": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_remote_code_kwargs": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multihot_target_format": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_class_metadata_with_custom_column": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_naflex_multilabel_loader": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_train_cli_rejects_metric_the_evaluator_does_not_produce": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_multilabel_train_cli_multihot": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_multilabel_train_and_validate_cli": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_class_weights_script": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_train_cli_loss_flags": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_capturable_zero_lr": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_capturable_fp16_small_lr": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_adam_clipping_threshold_cuda_graph": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_optimizer_foreach_chunked": [
+      "skipped when recorded"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [],
+  "known_tests": 4199,
+  "selected_tests": 63,
+  "time": {
+    "timed_tests": 520,
+    "all_s": 3726.247,
+    "selected_timed": 14,
+    "selected_s": 1.932
+  },
+  "durations": {
+    "tests/test_data.py::test_augmix_basic_mixes_non_square_and_single_band_images": 0.132,
+    "tests/test_data.py::test_augmix_blended_flag_respects_zero": 0.11,
+    "tests/test_data.py::test_auto_augment_factory_accepts_default_none_hparams": 0.255,
+    "tests/test_data.py::test_create_loader_disables_persistent_workers_without_workers": 0.039,
+    "tests/test_data.py::test_create_naflex_loader_disables_persistent_workers_without_workers": 0.091,
+    "tests/test_data.py::test_create_naflex_loader_grayscale": 0.271,
+    "tests/test_data.py::test_create_reader_preserves_tfds_name_case": 0.077,
+    "tests/test_data.py::test_eval_transform_center_crop_uses_requested_interpolation": 0.334,
+    "tests/test_data.py::test_multi_epochs_loader_follows_sampler_epoch": 0.293,
+    "tests/test_data.py::test_naflex_eval_patchify_can_preserve_spatial_patch_dimensions": 0.037,
+    "tests/test_data.py::test_naflex_no_aug_train_fits_seq_len_without_erasing": 0.061,
+    "tests/test_data.py::test_rand_augment_inc_flag_respects_zero": 0.111,
+    "tests/test_data.py::test_rand_bbox_minmax_can_reach_bottom_right_border": 0.074,
+    "tests/test_data.py::test_torch_dataset_name_case_insensitive": 0.047
+  },
+  "run_all_reason": null,
+  "diffed_from": "42586dbdf888d4ae43163badfae54e93f2e8c0de",
+  "changed": [
+    "python://pytorch-image-models/module/tests.test_data.func.test_create_naflex_loader_grayscale(tmp_path,is_training,patchify_channels_last,device)",
+    "python://pytorch-image-models/module/timm.data.naflex_loader.class.naflexprefetchloader.method.__init__(self,loader,mean,std,channels,device,img_dtype,re_prob,re_mode,re_count,re_num_splits,patchify_channels_last)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {},
+  "not_listed": []
+}

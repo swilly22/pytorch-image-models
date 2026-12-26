@@ -1,0 +1,165 @@
+{
+  "tests": {
+    "tests/test_data.py::test_create_naflex_loader_grayscale": [
+      "timm/data/dataset_factory.py:42 outside any function, read by its functions",
+      "timm/data/dataset_factory.py:42 outside any function",
+      "covers _search_split",
+      "covers create_dataset",
+      "reaches _is_train_split over CALLS"
+    ],
+    "tests/test_sweep.py::test_run_wsd_sweep_end_to_end": [
+      "timm/data/dataset_factory.py:42 outside any function, read by its functions",
+      "timm/data/dataset_factory.py:42 outside any function",
+      "covers _search_split",
+      "covers create_dataset",
+      "reaches _is_train_split over CALLS"
+    ],
+    "tests/test_train_resume.py::test_stop_epoch_and_milestones": [
+      "timm/data/dataset_factory.py:42 outside any function, read by its functions",
+      "timm/data/dataset_factory.py:42 outside any function",
+      "covers _search_split",
+      "covers create_dataset",
+      "reaches _is_train_split over CALLS"
+    ],
+    "tests/test_train_resume.py::test_stop_epoch_out_of_range": [
+      "timm/data/dataset_factory.py:42 outside any function, read by its functions",
+      "timm/data/dataset_factory.py:42 outside any function",
+      "covers _search_split",
+      "covers create_dataset",
+      "reaches _is_train_split over CALLS"
+    ],
+    "tests/test_train_resume.py::test_resume_auto_in_place": [
+      "timm/data/dataset_factory.py:42 outside any function, read by its functions",
+      "timm/data/dataset_factory.py:42 outside any function",
+      "covers _search_split",
+      "covers create_dataset",
+      "reaches _is_train_split over CALLS"
+    ],
+    "tests/test_train_resume.py::test_fresh_run_resets_existing_summary": [
+      "timm/data/dataset_factory.py:42 outside any function, read by its functions",
+      "timm/data/dataset_factory.py:42 outside any function",
+      "covers _search_split",
+      "covers create_dataset",
+      "reaches _is_train_split over CALLS"
+    ],
+    "tests/test_data.py::test_create_reader_preserves_tfds_name_case": [
+      "timm/data/dataset_factory.py:42 outside any function, read by its functions",
+      "timm/data/dataset_factory.py:42 outside any function",
+      "covers create_dataset",
+      "reaches _is_train_split over CALLS"
+    ],
+    "tests/test_data.py::test_torch_dataset_name_case_insensitive": [
+      "timm/data/dataset_factory.py:42 outside any function, read by its functions",
+      "timm/data/dataset_factory.py:42 outside any function",
+      "covers create_dataset",
+      "reaches _is_train_split over CALLS"
+    ],
+    "tests/test_data.py::test_hfds_sliced_imagefolder_split": [
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_hf_dataset_preserves_local_path_case": [
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_prefetch_loader_consumer_lifetime": [
+      "skipped when recorded"
+    ],
+    "tests/test_layers.py::test_patch_embed_interpolator_cache_survives_autocast": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hfds_split_expression_uses_loaded_sample_count": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multilabel_readers_and_loader": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hfids_more_workers_than_shards_fails_fast_when_training": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multilabel_class_map": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multi_field_binary_targets": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_sequence_of_dicts_path_yields_label_list": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_remote_code_kwargs": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multihot_target_format": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_class_metadata_with_custom_column": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_naflex_multilabel_loader": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_train_cli_rejects_metric_the_evaluator_does_not_produce": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_multilabel_train_cli_multihot": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_multilabel_train_and_validate_cli": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_class_weights_script": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_train_cli_loss_flags": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_capturable_zero_lr": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_capturable_fp16_small_lr": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_adam_clipping_threshold_cuda_graph": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_optimizer_foreach_chunked": [
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_torch_boolean_split_validation": [
+      "new test"
+    ],
+    "tests/test_data.py::test_folder_search_split_validation": [
+      "new test"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [],
+  "known_tests": 4199,
+  "selected_tests": 37,
+  "time": {
+    "timed_tests": 520,
+    "all_s": 3726.247,
+    "selected_timed": 8,
+    "selected_s": 25.075
+  },
+  "durations": {
+    "tests/test_data.py::test_create_naflex_loader_grayscale": 0.271,
+    "tests/test_data.py::test_create_reader_preserves_tfds_name_case": 0.077,
+    "tests/test_data.py::test_torch_dataset_name_case_insensitive": 0.047,
+    "tests/test_sweep.py::test_run_wsd_sweep_end_to_end": 23.873,
+    "tests/test_train_resume.py::test_fresh_run_resets_existing_summary": 0.3,
+    "tests/test_train_resume.py::test_resume_auto_in_place": 0.257,
+    "tests/test_train_resume.py::test_stop_epoch_and_milestones": 0.165,
+    "tests/test_train_resume.py::test_stop_epoch_out_of_range": 0.085
+  },
+  "run_all_reason": null,
+  "diffed_from": "42586dbdf888d4ae43163badfae54e93f2e8c0de",
+  "changed": [
+    "python://pytorch-image-models/module/tests.test_data.func.test_folder_search_split_validation(tmp_path)",
+    "python://pytorch-image-models/module/tests.test_data.func.test_torch_boolean_split_validation(monkeypatch)",
+    "python://pytorch-image-models/module/timm.data.dataset_factory.func._is_train_split(split,name)",
+    "python://pytorch-image-models/module/timm.data.dataset_factory.func._search_split(root,split)",
+    "python://pytorch-image-models/module/timm.data.dataset_factory.func.create_dataset(name,root,split,search_split,class_map,load_bytes,is_training,download,batch_size,num_samples,seed,repeats,input_img_mode,trust_remote_code,kwargs)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {},
+  "not_listed": []
+}

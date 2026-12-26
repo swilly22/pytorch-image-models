@@ -1,0 +1,637 @@
+{
+  "tests": {
+    "tests/test_models.py::test_model_inference": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_forward": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_backward": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_default_cfgs": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_default_cfgs_non_std": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_reset_classifier_keeps_pool": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_gcvit_batch_consistency": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_feature_hook_net_grad_checkpointing_order": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_pruned_efficientnet_in_chans": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_convit_dtype_change_after_forward": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_forward_torchscript": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 outside any function",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_forward_features": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_features_space2depth_reduction": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_features_output_stride": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_forward_intermediates_features": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_forward_intermediates": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_pruned_features_torchscript": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 outside any function",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_feature_getter_stage_ends_torchscript": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 outside any function",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_prune_intermediate_layers_params_used": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_inception_v3_aux_logits_reset_prune": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_prune_extra_blocks_stem_width": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_prune_class_token_avg_pool": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_head_hidden_size": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_eva_reset_classifier_removes_attention_pool": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_catavgmax_unsupported": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_samvit_feature_getter_channels": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_features_only_feature_cls_class": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_resnet_pruned_grad_checkpointing": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_forward_after_prune_intermediate_layers": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_prune_intermediate_layers_last_feature": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_prune_to_stem_feature": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_forward_intermediates_stop_early_final_norm": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_resnetv2_stem_feature_odd_size": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_nfnet_stem_feature_consistency": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_mobilenetv5_intermediate_final_features": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_forward_fx": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_backward_fx": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_naflexvit_direct_grid_sample_parity": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_naflexvit_direct_grid_sample_fullgraph": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_naflexvit_direct_grid_sample_export": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_naflexvit_forward_intermediates_dict_input": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_naflexvit_mixed_rope_dict_input": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_naflexvit_patch_interpolation_capability": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_naflexvit_key_only_attn_mask_is_opt_in_and_post_patch_dropout": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_naflexvit_key_only_attn_mask_output_parity": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_radio_checkpoint_filter": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_naflexvit_sapiens2_conversion": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_features_only_grad_checkpointing_backward": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import",
+      "changed test"
+    ],
+    "tests/test_models.py::test_gemma4_forward_intermediates_dict_output": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_vit_classifier_encoder_hooks": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_init_weights_after_to_empty": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_vit_classifier_checkpoint": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_vit_classifier_pruned_features": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 outside any function",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_efficientvim_branch_features": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_mobile_model_fusion_features": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 outside any function",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_reinit_after_to_empty": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_set_input_size": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_set_input_size_stage_windows": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_set_input_size_window_ratios": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_set_input_size_invalid_and_min_windows": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_resize_metadata": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_resize_odd_stage_sizes": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_set_input_size_after_pruning": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_script_after_resize": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_compile_resize_guards": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_hybrid_vit_set_input_size_dtype": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_headless_checkpoint_reload": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_relpos_non_square_checkpoint_reload": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_relpos_non_square_set_input_size": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_relpos_family_set_input_size": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_window_padding": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_swin_family_dynamic_mask_trace": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_eval_refreshes_attention_bias_cache": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_eval_attention_bias_cache_after_dtype_change": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_eval_attention_forward_after_dtype_change": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_attention_bias_cache_apply_preserves_recurse_argument": [
+      "tests/test_models.py:598 outside any function",
+      "tests/test_models.py:598 in a function's header, run at import",
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_load_pretrained": [
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_features_pretrained": [
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_prune_intermediate_layers_contract": [
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_forward_fx_torchscript": [
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_models.py::test_model_forward_torchscript_with_features_fx": [
+      "tests/test_models.py:598 in a function's header, run at import"
+    ],
+    "tests/test_model_input.py::test_feature_wrapper_retains_input_contract": [
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_prune.py::test_pruned_feature_info_matches_forward": [
+      "timm/models/_features.py:490 in a function's header, run at import"
+    ],
+    "tests/test_data.py::test_hfds_sliced_imagefolder_split": [
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_hf_dataset_preserves_local_path_case": [
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_prefetch_loader_consumer_lifetime": [
+      "skipped when recorded"
+    ],
+    "tests/test_layers.py::test_patch_embed_interpolator_cache_survives_autocast": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hfds_split_expression_uses_loaded_sample_count": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multilabel_readers_and_loader": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hfids_more_workers_than_shards_fails_fast_when_training": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multilabel_class_map": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multi_field_binary_targets": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_sequence_of_dicts_path_yields_label_list": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_remote_code_kwargs": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multihot_target_format": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_class_metadata_with_custom_column": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_naflex_multilabel_loader": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_train_cli_rejects_metric_the_evaluator_does_not_produce": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_multilabel_train_cli_multihot": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_multilabel_train_and_validate_cli": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_class_weights_script": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_train_cli_loss_flags": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_capturable_zero_lr": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_capturable_fp16_small_lr": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_adam_clipping_threshold_cuda_graph": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_optimizer_foreach_chunked": [
+      "skipped when recorded"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [
+    "python://pytorch-image-models/module/timm.models._features.class.featuregetternet.method.set_grad_checkpointing(self,enable)"
+  ],
+  "known_tests": 4199,
+  "selected_tests": 1530,
+  "time": {
+    "timed_tests": 520,
+    "all_s": 3726.247,
+    "selected_timed": 69,
+    "selected_s": 3010.19
+  },
+  "durations": {
+    "tests/test_model_input.py::test_feature_wrapper_retains_input_contract": 0.072,
+    "tests/test_models.py::test_attention_bias_cache_apply_preserves_recurse_argument": 0.035,
+    "tests/test_models.py::test_catavgmax_unsupported": 1.217,
+    "tests/test_models.py::test_convit_dtype_change_after_forward": 0.204,
+    "tests/test_models.py::test_efficientvim_branch_features": 0.14,
+    "tests/test_models.py::test_eva_reset_classifier_removes_attention_pool": 0.307,
+    "tests/test_models.py::test_eval_attention_bias_cache_after_dtype_change": 0.561,
+    "tests/test_models.py::test_eval_attention_forward_after_dtype_change": 0.037,
+    "tests/test_models.py::test_eval_refreshes_attention_bias_cache": 1.208,
+    "tests/test_models.py::test_feature_getter_stage_ends_torchscript": 8.04,
+    "tests/test_models.py::test_feature_hook_net_grad_checkpointing_order": 0.813,
+    "tests/test_models.py::test_features_only_feature_cls_class": 1.111,
+    "tests/test_models.py::test_features_only_grad_checkpointing_backward": 1.736,
+    "tests/test_models.py::test_forward_after_prune_intermediate_layers": 13.32,
+    "tests/test_models.py::test_forward_intermediates_stop_early_final_norm": 0.837,
+    "tests/test_models.py::test_gcvit_batch_consistency": 0.564,
+    "tests/test_models.py::test_gemma4_forward_intermediates_dict_output": 0.092,
+    "tests/test_models.py::test_head_hidden_size": 4.303,
+    "tests/test_models.py::test_headless_checkpoint_reload": 0.757,
+    "tests/test_models.py::test_hybrid_vit_set_input_size_dtype": 0.098,
+    "tests/test_models.py::test_inception_v3_aux_logits_reset_prune": 0.822,
+    "tests/test_models.py::test_mobile_model_fusion_features": 6.261,
+    "tests/test_models.py::test_mobilenetv5_intermediate_final_features": 1.495,
+    "tests/test_models.py::test_model_default_cfgs": 2807.071,
+    "tests/test_models.py::test_model_features_output_stride": 0.447,
+    "tests/test_models.py::test_model_features_space2depth_reduction": 1.675,
+    "tests/test_models.py::test_model_inference": 36.959,
+    "tests/test_models.py::test_model_init_weights_after_to_empty": 0.346,
+    "tests/test_models.py::test_naflexvit_direct_grid_sample_export": 0.693,
+    "tests/test_models.py::test_naflexvit_direct_grid_sample_fullgraph": 1.058,
+    "tests/test_models.py::test_naflexvit_direct_grid_sample_parity": 0.079,
+    "tests/test_models.py::test_naflexvit_forward_intermediates_dict_input": 0.06,
+    "tests/test_models.py::test_naflexvit_key_only_attn_mask_is_opt_in_and_post_patch_dropout": 0.046,
+    "tests/test_models.py::test_naflexvit_key_only_attn_mask_output_parity": 0.165,
+    "tests/test_models.py::test_naflexvit_mixed_rope_dict_input": 0.054,
+    "tests/test_models.py::test_naflexvit_patch_interpolation_capability": 0.054,
+    "tests/test_models.py::test_naflexvit_sapiens2_conversion": 0.694,
+    "tests/test_models.py::test_nfnet_stem_feature_consistency": 0.135,
+    "tests/test_models.py::test_prune_class_token_avg_pool": 0.423,
+    "tests/test_models.py::test_prune_extra_blocks_stem_width": 0.174,
+    "tests/test_models.py::test_prune_intermediate_layers_last_feature": 2.73,
+    "tests/test_models.py::test_prune_intermediate_layers_params_used": 45.752,
+    "tests/test_models.py::test_prune_to_stem_feature": 0.583,
+    "tests/test_models.py::test_pruned_efficientnet_in_chans": 0.997,
+    "tests/test_models.py::test_pruned_features_torchscript": 1.489,
+    "tests/test_models.py::test_radio_checkpoint_filter": 0.459,
+    "tests/test_models.py::test_relpos_family_set_input_size": 1.935,
+    "tests/test_models.py::test_relpos_non_square_checkpoint_reload": 0.763,
+    "tests/test_models.py::test_relpos_non_square_set_input_size": 0.794,
+    "tests/test_models.py::test_reset_classifier_keeps_pool": 0.467,
+    "tests/test_models.py::test_resnet_pruned_grad_checkpointing": 0.083,
+    "tests/test_models.py::test_resnetv2_stem_feature_odd_size": 0.73,
+    "tests/test_models.py::test_samvit_feature_getter_channels": 0.421,
+    "tests/test_models.py::test_swin_family_compile_resize_guards": 23.113,
+    "tests/test_models.py::test_swin_family_dynamic_mask_trace": 1.54,
+    "tests/test_models.py::test_swin_family_reinit_after_to_empty": 0.57,
+    "tests/test_models.py::test_swin_family_resize_metadata": 0.271,
+    "tests/test_models.py::test_swin_family_resize_odd_stage_sizes": 0.918,
+    "tests/test_models.py::test_swin_family_script_after_resize": 8.071,
+    "tests/test_models.py::test_swin_family_set_input_size": 1.288,
+    "tests/test_models.py::test_swin_family_set_input_size_after_pruning": 0.276,
+    "tests/test_models.py::test_swin_family_set_input_size_invalid_and_min_windows": 0.297,
+    "tests/test_models.py::test_swin_family_set_input_size_stage_windows": 15.068,
+    "tests/test_models.py::test_swin_family_set_input_size_window_ratios": 2.247,
+    "tests/test_models.py::test_swin_family_window_padding": 0.324,
+    "tests/test_models.py::test_vit_classifier_checkpoint": 0.319,
+    "tests/test_models.py::test_vit_classifier_encoder_hooks": 0.287,
+    "tests/test_models.py::test_vit_classifier_pruned_features": 0.702,
+    "tests/test_prune.py::test_pruned_feature_info_matches_forward": 3.533
+  },
+  "run_all_reason": null,
+  "diffed_from": "42586dbdf888d4ae43163badfae54e93f2e8c0de",
+  "changed": [
+    "python://pytorch-image-models/module/tests.test_models.func.test_features_only_grad_checkpointing_backward(model_name,model_kwargs)",
+    "python://pytorch-image-models/module/timm.models._features.class.featuregetternet.method.set_grad_checkpointing(self,enable)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {},
+  "not_listed": []
+}

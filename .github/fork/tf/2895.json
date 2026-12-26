@@ -1,0 +1,441 @@
+{
+  "tests": {
+    "tests/test_layers_pool.py::test_max_pool2d_same_dilation": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAdaptiveAvgMaxPool::test_adaptive_avgmax_pool2d": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAdaptiveAvgMaxPool::test_select_adaptive_pool2d": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAdaptiveAvgMaxPool::test_adaptive_avgmax_pool2d_module": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAdaptiveAvgMaxPool::test_select_adaptive_pool2d_module": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAdaptiveAvgMaxPool::test_select_adaptive_pool2d_fast": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_basic": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_multi_latent": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_q_proj_default_unchanged": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_no_q_proj": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_latent_dim": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_no_q_proj_requires_matching_dim": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_basic": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_different_feat_size": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_rectangular_source": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_rot_attention_pool2d_basic": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_rot_attention_pool2d_different_sizes": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_rot_attention_pool2d_rope_types": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_out_features": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_reset": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_pre_logits": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_qkv_separate": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_class_token": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_prr_basic": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_prr_avg_pool": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_prr_parameter_free": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_prr_with_norms": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_out_features": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestLsePool::test_lse_plus_2d_basic": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestLsePool::test_lse_plus_2d_no_flatten": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestLsePool::test_lse_plus_1d_basic": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestLsePool::test_lse_high_r_approximates_max": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestLsePool::test_lse_low_r_approximates_avg": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestLsePool::test_lse_learnable_r_gradient": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestSimPool::test_simpool_2d_basic": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestSimPool::test_simpool_1d_basic": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestSimPool::test_simpool_multi_head": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestSimPool::test_simpool_with_gamma": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestSimPool::test_simpool_qk_norm": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestPoolingCommon::test_gradient_flow": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestPoolingCommon::test_torchscript": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestPoolingCommon::test_eval_deterministic": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestPoolingCommon::test_different_spatial_sizes": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestBlurPool::test_blur_pool_2d_basic": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestBlurPool::test_blur_pool_2d_stride": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::TestPool1d::test_global_pool_nlc": [
+      "tests/test_layers_pool.py:15 outside any function",
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "tests/test_layers_pool.py:15 in a function's header, run at import"
+    ],
+    "tests/test_layers_pool.py::test_avg_pool2d_same_excludes_padding": [
+      "tests/test_layers_pool.py:15 in a function's header, run at import",
+      "new test"
+    ],
+    "tests/test_data.py::test_hfds_sliced_imagefolder_split": [
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_hf_dataset_preserves_local_path_case": [
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_prefetch_loader_consumer_lifetime": [
+      "skipped when recorded"
+    ],
+    "tests/test_layers.py::test_patch_embed_interpolator_cache_survives_autocast": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hfds_split_expression_uses_loaded_sample_count": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multilabel_readers_and_loader": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hfids_more_workers_than_shards_fails_fast_when_training": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multilabel_class_map": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multi_field_binary_targets": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_sequence_of_dicts_path_yields_label_list": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_remote_code_kwargs": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multihot_target_format": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_class_metadata_with_custom_column": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_naflex_multilabel_loader": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_train_cli_rejects_metric_the_evaluator_does_not_produce": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_multilabel_train_cli_multihot": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_multilabel_train_and_validate_cli": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_class_weights_script": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_train_cli_loss_flags": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_capturable_zero_lr": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_capturable_fp16_small_lr": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_adam_clipping_threshold_cuda_graph": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_optimizer_foreach_chunked": [
+      "skipped when recorded"
+    ],
+    "tests/test_models.py::test_model_forward": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_backward": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-maxvit_base_tf_224.in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-maxvit_base_tf_384.in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-maxvit_base_tf_384.in21k_ft_in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-maxvit_large_tf_224.in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-maxvit_large_tf_384.in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-maxvit_large_tf_384.in21k_ft_in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-maxvit_small_tf_224.in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-maxvit_small_tf_384.in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-maxvit_tiny_tf_224.in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-maxvit_tiny_tf_384.in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_default_cfgs[1-nasnetalarge.tf_in1k]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_forward_torchscript": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_forward_features": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_forward_intermediates_features": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_forward_intermediates": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_forward_after_prune_intermediate_layers[nasnetalarge]": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_forward_fx": [
+      "covers forward"
+    ],
+    "tests/test_models.py::test_model_backward_fx": [
+      "covers forward"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [
+    "python://pytorch-image-models/module/tests.test_layers_pool.func.test_avg_pool2d_same_excludes_padding(kernel_size,stride).func._window_sum(t)",
+    "python://pytorch-image-models/module/timm.layers.pool2d_same.func.avg_pool2d_same(x,kernel_size,stride,padding,ceil_mode,count_include_pad)"
+  ],
+  "known_tests": 4199,
+  "selected_tests": 152,
+  "time": {
+    "timed_tests": 518,
+    "all_s": 905.856,
+    "selected_timed": 46,
+    "selected_s": 4.902
+  },
+  "durations": {
+    "tests/test_layers_pool.py::TestAdaptiveAvgMaxPool::test_adaptive_avgmax_pool2d": 0.036,
+    "tests/test_layers_pool.py::TestAdaptiveAvgMaxPool::test_adaptive_avgmax_pool2d_module": 0.037,
+    "tests/test_layers_pool.py::TestAdaptiveAvgMaxPool::test_select_adaptive_pool2d": 0.036,
+    "tests/test_layers_pool.py::TestAdaptiveAvgMaxPool::test_select_adaptive_pool2d_fast": 0.036,
+    "tests/test_layers_pool.py::TestAdaptiveAvgMaxPool::test_select_adaptive_pool2d_module": 0.037,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_basic": 0.041,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_class_token": 0.084,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_different_feat_size": 0.044,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_out_features": 0.53,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_pre_logits": 0.081,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_qkv_separate": 0.081,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_rectangular_source": 0.267,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool2d_reset": 0.267,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_basic": 0.043,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_latent_dim": 0.044,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_multi_latent": 0.043,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_no_q_proj": 0.078,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_no_q_proj_requires_matching_dim": 0.035,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_out_features": 0.254,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_latent_q_proj_default_unchanged": 0.056,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_prr_avg_pool": 0.036,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_prr_basic": 0.037,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_prr_parameter_free": 0.034,
+    "tests/test_layers_pool.py::TestAttentionPool::test_attention_pool_prr_with_norms": 0.037,
+    "tests/test_layers_pool.py::TestAttentionPool::test_rot_attention_pool2d_basic": 0.043,
+    "tests/test_layers_pool.py::TestAttentionPool::test_rot_attention_pool2d_different_sizes": 0.046,
+    "tests/test_layers_pool.py::TestAttentionPool::test_rot_attention_pool2d_rope_types": 0.046,
+    "tests/test_layers_pool.py::TestBlurPool::test_blur_pool_2d_basic": 0.039,
+    "tests/test_layers_pool.py::TestBlurPool::test_blur_pool_2d_stride": 0.039,
+    "tests/test_layers_pool.py::TestLsePool::test_lse_high_r_approximates_max": 0.037,
+    "tests/test_layers_pool.py::TestLsePool::test_lse_learnable_r_gradient": 0.038,
+    "tests/test_layers_pool.py::TestLsePool::test_lse_low_r_approximates_avg": 0.037,
+    "tests/test_layers_pool.py::TestLsePool::test_lse_plus_1d_basic": 0.035,
+    "tests/test_layers_pool.py::TestLsePool::test_lse_plus_2d_basic": 0.037,
+    "tests/test_layers_pool.py::TestLsePool::test_lse_plus_2d_no_flatten": 0.037,
+    "tests/test_layers_pool.py::TestPool1d::test_global_pool_nlc": 0.035,
+    "tests/test_layers_pool.py::TestPoolingCommon::test_different_spatial_sizes": 0.127,
+    "tests/test_layers_pool.py::TestPoolingCommon::test_eval_deterministic": 0.282,
+    "tests/test_layers_pool.py::TestPoolingCommon::test_gradient_flow": 0.373,
+    "tests/test_layers_pool.py::TestPoolingCommon::test_torchscript": 0.691,
+    "tests/test_layers_pool.py::TestSimPool::test_simpool_1d_basic": 0.037,
+    "tests/test_layers_pool.py::TestSimPool::test_simpool_2d_basic": 0.038,
+    "tests/test_layers_pool.py::TestSimPool::test_simpool_multi_head": 0.039,
+    "tests/test_layers_pool.py::TestSimPool::test_simpool_qk_norm": 0.037,
+    "tests/test_layers_pool.py::TestSimPool::test_simpool_with_gamma": 0.038,
+    "tests/test_layers_pool.py::test_max_pool2d_same_dilation": 0.497,
+    "tests/test_models.py::test_forward_after_prune_intermediate_layers": 13.32,
+    "tests/test_models.py::test_model_default_cfgs": 2807.071
+  },
+  "run_all_reason": null,
+  "diffed_from": "42586dbdf888d4ae43163badfae54e93f2e8c0de",
+  "changed": [
+    "python://pytorch-image-models/module/tests.test_layers_pool.func.test_avg_pool2d_same_excludes_padding(kernel_size,stride)",
+    "python://pytorch-image-models/module/tests.test_layers_pool.func.test_avg_pool2d_same_excludes_padding(kernel_size,stride).func._window_sum(t)",
+    "python://pytorch-image-models/module/timm.layers.pool2d_same.class.avgpool2dsame.method.forward(self,x)",
+    "python://pytorch-image-models/module/timm.layers.pool2d_same.func.avg_pool2d_same(x,kernel_size,stride,padding,ceil_mode,count_include_pad)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {},
+  "not_listed": []
+}

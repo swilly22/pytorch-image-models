@@ -1,0 +1,192 @@
+{
+  "tests": {
+    "tests/test_naflex_dataset.py::test_naflex_epoch_batches_are_prepared_when_iteration_starts": [
+      "tests/test_naflex_dataset.py:51 outside any function",
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "timm/data/naflex_dataset.py:302 outside any function, read by its functions",
+      "timm/data/naflex_dataset.py:303 in a function's header, run at import",
+      "covers __init__",
+      "covers _create_canonical_schedule",
+      "covers _prepare_epoch_batches",
+      "covers __iter__"
+    ],
+    "tests/test_naflex_dataset.py::test_naflex_persistent_workers_read_shared_epoch": [
+      "tests/test_naflex_dataset.py:51 outside any function",
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "timm/data/naflex_dataset.py:302 outside any function, read by its functions",
+      "timm/data/naflex_dataset.py:303 in a function's header, run at import",
+      "covers __init__",
+      "covers _create_canonical_schedule",
+      "covers _prepare_epoch_batches",
+      "covers __iter__"
+    ],
+    "tests/test_naflex_dataset.py::test_naflex_persistent_workers_disable_mixup_at_configured_epoch": [
+      "tests/test_naflex_dataset.py:51 outside any function",
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "timm/data/naflex_dataset.py:302 outside any function, read by its functions",
+      "timm/data/naflex_dataset.py:303 in a function's header, run at import",
+      "covers __init__",
+      "covers _create_canonical_schedule",
+      "covers _prepare_epoch_batches",
+      "covers __iter__",
+      "changed test"
+    ],
+    "tests/test_naflex_dataset.py::test_naflex_schedules_only_full_batches": [
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "new test"
+    ],
+    "tests/test_naflex_dataset.py::test_naflex_raises_on_entirely_failed_batch": [
+      "tests/test_naflex_dataset.py:51 in a function's header, run at import",
+      "new test"
+    ],
+    "tests/test_data.py::test_naflex_no_aug_train_fits_seq_len_without_erasing": [
+      "timm/data/naflex_dataset.py:302 outside any function, read by its functions",
+      "timm/data/naflex_dataset.py:303 in a function's header, run at import",
+      "covers __init__",
+      "covers _create_canonical_schedule"
+    ],
+    "tests/test_data.py::test_create_naflex_loader_grayscale": [
+      "timm/data/naflex_dataset.py:302 outside any function, read by its functions",
+      "timm/data/naflex_dataset.py:303 in a function's header, run at import",
+      "covers __init__",
+      "covers _create_canonical_schedule",
+      "covers _prepare_epoch_batches",
+      "covers __iter__"
+    ],
+    "tests/test_data.py::test_create_naflex_loader_disables_persistent_workers_without_workers": [
+      "timm/data/naflex_dataset.py:302 outside any function, read by its functions",
+      "timm/data/naflex_dataset.py:303 in a function's header, run at import",
+      "covers __init__",
+      "covers _create_canonical_schedule"
+    ],
+    "tests/test_data.py::test_hfds_sliced_imagefolder_split": [
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_hf_dataset_preserves_local_path_case": [
+      "skipped when recorded"
+    ],
+    "tests/test_data.py::test_prefetch_loader_consumer_lifetime": [
+      "skipped when recorded"
+    ],
+    "tests/test_layers.py::test_patch_embed_interpolator_cache_survives_autocast": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hfds_split_expression_uses_loaded_sample_count": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multilabel_readers_and_loader": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hfids_more_workers_than_shards_fails_fast_when_training": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multilabel_class_map": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multi_field_binary_targets": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_sequence_of_dicts_path_yields_label_list": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_remote_code_kwargs": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_multihot_target_format": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_hf_class_metadata_with_custom_column": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_naflex_multilabel_loader": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_train_cli_rejects_metric_the_evaluator_does_not_produce": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_multilabel_train_cli_multihot": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_multilabel_train_and_validate_cli": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_class_weights_script": [
+      "skipped when recorded"
+    ],
+    "tests/test_multilabel.py::test_train_cli_loss_flags": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_capturable_zero_lr": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_capturable_fp16_small_lr": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_adam_clipping_threshold_cuda_graph": [
+      "skipped when recorded"
+    ],
+    "tests/test_optim.py::test_optimizer_foreach_chunked": [
+      "skipped when recorded"
+    ]
+  },
+  "run_all": [],
+  "uncovered": [
+    "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method.__len__(self)",
+    "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method.__len__(self)"
+  ],
+  "known_tests": 4198,
+  "selected_tests": 35,
+  "time": {
+    "timed_tests": 519,
+    "all_s": 3726.197,
+    "selected_timed": 6,
+    "selected_s": 1.157
+  },
+  "durations": {
+    "tests/test_data.py::test_create_naflex_loader_disables_persistent_workers_without_workers": 0.091,
+    "tests/test_data.py::test_create_naflex_loader_grayscale": 0.271,
+    "tests/test_data.py::test_naflex_no_aug_train_fits_seq_len_without_erasing": 0.061,
+    "tests/test_naflex_dataset.py::test_naflex_epoch_batches_are_prepared_when_iteration_starts": 0.053,
+    "tests/test_naflex_dataset.py::test_naflex_persistent_workers_disable_mixup_at_configured_epoch": 0.353,
+    "tests/test_naflex_dataset.py::test_naflex_persistent_workers_read_shared_epoch": 0.328
+  },
+  "run_all_reason": null,
+  "diffed_from": "42586dbdf888d4ae43163badfae54e93f2e8c0de",
+  "changed": [
+    "python://pytorch-image-models/module/tests.test_naflex_dataset.func.test_naflex_persistent_workers_disable_mixup_at_configured_epoch()",
+    "python://pytorch-image-models/module/tests.test_naflex_dataset.func.test_naflex_raises_on_entirely_failed_batch(mixup)",
+    "python://pytorch-image-models/module/tests.test_naflex_dataset.func.test_naflex_schedules_only_full_batches()",
+    "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method.__init__(self,base_dataset,patch_size,patch_size_choices,patch_size_choice_probs,seq_lens,max_tokens_per_batch,transform_factory,mixup_fn,seed,shuffle,distributed,rank,world_size,epoch,batch_divisor,patchify_channels_last)",
+    "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method.__iter__(self)",
+    "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method.__len__(self)",
+    "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method._create_canonical_schedule(self)",
+    "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method._prepare_epoch_batches(self,epoch)"
+  ],
+  "unlisted_tests": [],
+  "removed_tests": {
+    "tests/test_naflex_dataset.py::test_naflex_epoch_prep_warnings_only_emitted_by_worker_zero": [
+      "python://pytorch-image-models/module/tests.test_naflex_dataset.func._create_naflex_dataset(epoch,mixup_fn)",
+      "python://pytorch-image-models/module/tests.test_naflex_dataset",
+      "python://pytorch-image-models/module/tests.test_naflex_dataset.class._tensorimagedataset.method.__init__(self,length)",
+      "python://pytorch-image-models/module/tests.test_naflex_dataset.class._tensorimagedataset.method.__len__(self)",
+      "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexcollator.method.__init__(self,max_seq_len)",
+      "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method.__init__(self,base_dataset,patch_size,patch_size_choices,patch_size_choice_probs,seq_lens,max_tokens_per_batch,transform_factory,mixup_fn,seed,shuffle,distributed,rank,world_size,epoch,batch_divisor,patchify_channels_last)",
+      "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method._create_canonical_schedule(self)",
+      "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method.__len__(self)",
+      "python://pytorch-image-models/module/timm.data.naflex_dataset.class.naflexmapdatasetwrapper.method.__iter__(self)",
+      "python://pytorch-image-models/module/timm.data.naflex_transforms.class.patchify.method.__init__(self,patch_size,flatten_patches,channels_last)",
+      "python://pytorch-image-models/module/timm.data.naflex_dataset.func.calculate_naflex_batch_size(tokens_per_batch,seq_len,max_size,divisor,rounding)",
+      "python://pytorch-image-models/module/timm.data.naflex_dataset.func._resolve_patch_cfg(patch_size,patch_size_choices,patch_size_choice_probs)",
+      "python://pytorch-image-models/module/timm.layers.helpers.func._ntuple(n).func.parse(x)",
+      "python://pytorch-image-models/module/timm.data.readers.shared_count.class.sharedcount.method.__init__(self,epoch)",
+      "python://pytorch-image-models/module/timm.data.readers.shared_count.class.sharedcount.method.value(self)"
+    ]
+  },
+  "not_listed": []
+}
