@@ -62,7 +62,7 @@ jobs:
         fi
     - name: FORK ONLY build Auryn wheels from feat/case-level-selection-1229
       run: |
-        git clone -q https://github.com/FalkorDB/Auryn "$RUNNER_TEMP/auryn-src" && git -C "$RUNNER_TEMP/auryn-src" checkout -q 8e26f9262
+        git clone -q -b feat/case-level-selection-1229 https://github.com/FalkorDB/Auryn "$RUNNER_TEMP/auryn-src" && git -C "$RUNNER_TEMP/auryn-src" log -1 --oneline
         pipx run uv build -q --wheel "$RUNNER_TEMP/auryn-src/packages/core" -o "$RUNNER_TEMP/aw"
         pipx run uv build -q --wheel "$RUNNER_TEMP/auryn-src/packages/python" -o "$RUNNER_TEMP/aw"
         ls "$RUNNER_TEMP/aw"
