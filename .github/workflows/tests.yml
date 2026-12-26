@@ -41,7 +41,7 @@ jobs:
     - name: Select tests
       id: auryn
       if: steps.message.outputs.all != 'true'
-      uses: FalkorDB/auryn-test-impact@bdf59e428336008b896a4e304d3229770fef0ed2  # v1.13.0
+      uses: FalkorDB/auryn-test-impact@70f9d35e79406b8f3190094458ca7eca88e91c2b  # v1.13.1
       continue-on-error: true
       with:
         auryn-version: 1.9.12

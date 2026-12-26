@@ -22,7 +22,7 @@ jobs:
     if: github.repository == 'swilly22/pytorch-image-models' && vars.TEST_IMPACT != 'off'
     strategy:
       fail-fast: false
-      max-parallel: 5
+      max-parallel: 4
       matrix:
         # together, every test tests.yml runs; the TorchScript tests where they run
         include:
@@ -74,7 +74,7 @@ jobs:
           echo "HF_OIDC_RESOURCE=rwightman" >> "$GITHUB_ENV"
         fi
     - name: Record test coverage
-      uses: FalkorDB/auryn-test-impact@bdf59e428336008b896a4e304d3229770fef0ed2  # v1.13.0
+      uses: FalkorDB/auryn-test-impact@70f9d35e79406b8f3190094458ca7eca88e91c2b  # v1.13.1
       env:
         LD_PRELOAD: /usr/lib/x86_64-linux-gnu/libtcmalloc.so.4
         TIMEOUT: 600  # the per-test timeouts in test_models.py, with room for the coverage tracer
@@ -96,7 +96,7 @@ jobs:
       actions: write  # keeps the recording in the Actions cache, replacing the previous entry
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
-    - uses: FalkorDB/auryn-test-impact@bdf59e428336008b896a4e304d3229770fef0ed2  # v1.13.0
+    - uses: FalkorDB/auryn-test-impact@70f9d35e79406b8f3190094458ca7eca88e91c2b  # v1.13.1
       with:
         auryn-version: 1.9.12
         default-branch: vmain
