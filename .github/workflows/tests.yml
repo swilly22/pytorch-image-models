@@ -6,10 +6,23 @@ on:
   pull_request:
     branches: [ tia-base ]
   workflow_dispatch:
+    inputs:
+      args:
+        description: pytest options for the marker runs
+        default: --forked
+      threads:
+        description: OMP / MKL threads
+        default: '2'
+      pythons:
+        description: JSON list of the Python versions (empty = both)
+        default: ''
+      markers:
+        description: JSON list of the markers to run (empty = all)
+        default: ''
 
 env:
-  OMP_NUM_THREADS: 2
-  MKL_NUM_THREADS: 2
+  OMP_NUM_THREADS: ${{ inputs.threads || 2 }}
+  MKL_NUM_THREADS: ${{ inputs.threads || 2 }}
 
 jobs:
   # Test impact: the tests a pull request can affect, picked by Auryn
@@ -64,18 +77,8 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        python: ['3.10', '3.14']
-        testmarker:
-          - '-k "not test_models"'
-          - '-m base'
-          - '-m forward'
-          - '-m backward'
-          - '-m "cfg and not cfg_nonstd"'
-          - '-m cfg_nonstd'
-          - '-m torchscript'
-          - '-m features'
-          - '-m fxforward'
-          - '-m fxbackward'
+        python: ${{ fromJSON(inputs.pythons || '["3.10", "3.14"]') }}
+        testmarker: ${{ fromJSON(inputs.markers || '["-k \"not test_models\"", "-m base", "-m forward", "-m backward", "-m \"cfg and not cfg_nonstd\"", "-m cfg_nonstd", "-m torchscript", "-m features", "-m fxforward", "-m fxbackward"]') }}
         include:
           - python: '3.10'
             torch: {base: '1.13.0', vision: '0.14.0'}
@@ -158,10 +161,10 @@ jobs:
         SELECT: ${{ runner.temp }}/auryn-select
       run: |
         if [ "$ALL" = true ]; then
-          pytest -vv --forked --durations=0 ${{ matrix.testmarker }} tests
+          pytest -vv ${{ inputs.args || '--forked' }} --durations=0 ${{ matrix.testmarker }} tests
         elif [ -s "$SELECT/auryn_tests.txt" ]; then
           # the plugin collects the selected test files and keeps the selected tests
-          PYTHONPATH="$SELECT" pytest -vv --forked --durations=0 ${{ matrix.testmarker }} -p auryn_select
+          PYTHONPATH="$SELECT" pytest -vv ${{ inputs.args || '--forked' }} --durations=0 ${{ matrix.testmarker }} -p auryn_select
         else
           echo "Test impact: no test runs the changed code"
         fi
