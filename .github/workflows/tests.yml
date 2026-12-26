@@ -2,9 +2,10 @@ name: Python tests
 
 on:
   push:
-    branches: [ main ]
+    branches: [ tia-base ]
   pull_request:
-    branches: [ main ]
+    branches: [ tia-base ]
+  workflow_dispatch:
 
 env:
   OMP_NUM_THREADS: 2
@@ -59,6 +60,8 @@ jobs:
     if: ${{ !cancelled() }}
     name: Run tests on ${{ matrix.os }} with Python ${{ matrix.python }}
     strategy:
+      max-parallel: 6
+      fail-fast: false
       matrix:
         os: [ubuntu-latest]
         python: ['3.10', '3.14']
@@ -88,7 +91,6 @@ jobs:
 
     permissions:
       contents: read
-      id-token: write  # mint an OIDC token to exchange for a short-lived HF Hub token
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1

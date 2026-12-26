@@ -6,7 +6,7 @@ name: Test impact
 # Off with the repository variable TEST_IMPACT=off.
 on:
   push:
-    branches: [ main ]
+    branches: [ tia-base ]
   workflow_dispatch:
 
 env:
@@ -23,13 +23,12 @@ concurrency:
 jobs:
   record:
     name: Record test coverage
-    if: github.repository == 'huggingface/pytorch-image-models' && vars.TEST_IMPACT != 'off'
+    if: github.repository == 'swilly22/pytorch-image-models' && vars.TEST_IMPACT != 'off'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     permissions:
       contents: read
       actions: write  # keeps the recording in the Actions cache, replacing the previous entry
-      id-token: write  # mint an OIDC token to exchange for a short-lived HF Hub token
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
