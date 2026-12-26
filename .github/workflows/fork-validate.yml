@@ -1,0 +1,53 @@
+name: FORK ONLY case-level validation
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        default: 408cf124
+env:
+  OMP_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      with:
+        fetch-depth: 0
+    - run: cp -r .github/fork "$RUNNER_TEMP/fork"
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v6
+      with:
+        python-version: '3.14'
+    - name: Install
+      run: |
+        pip install -r requirements-dev.txt pytest-cov
+        sudo sed -i 's/azure\.//' /etc/apt/sources.list
+        sudo apt update
+        sudo apt install -y libgoogle-perftools4t64
+        pip install --no-cache-dir torch==2.15.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+        pip install -r requirements.txt
+    - name: Auryn from git
+      env:
+        REF: ${{ inputs.ref }}
+      run: |
+        git clone -q https://github.com/FalkorDB/Auryn "$RUNNER_TEMP/auryn-src"
+        git -C "$RUNNER_TEMP/auryn-src" fetch -q origin "$REF" 2>/dev/null || true
+        git -C "$RUNNER_TEMP/auryn-src" checkout -q "$REF" && git -C "$RUNNER_TEMP/auryn-src" log -1 --oneline
+        pipx run uv build -q --wheel "$RUNNER_TEMP/auryn-src/packages/core" -o "$RUNNER_TEMP/aw"
+        pipx run uv build -q --wheel "$RUNNER_TEMP/auryn-src/packages/python" -o "$RUNNER_TEMP/aw"
+        pipx run uv venv -q -p 3.12 "$RUNNER_TEMP/av"
+        VIRTUAL_ENV="$RUNNER_TEMP/av" pipx run uv pip install -q "$RUNNER_TEMP"/aw/*.whl --find-links "$RUNNER_TEMP/aw" "auryn-core[embedded]"
+    - name: Checks
+      env:
+        LD_PRELOAD: /usr/lib/x86_64-linux-gnu/libtcmalloc.so.4
+        TIMEOUT: '600'
+      run: bash .github/fork/validate.sh
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+      if: always()
+      with:
+        name: validate
+        path: ${{ runner.temp }}/out
+        retention-days: 5
