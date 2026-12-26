@@ -60,7 +60,7 @@ jobs:
         LD_PRELOAD: /usr/lib/x86_64-linux-gnu/libtcmalloc.so.4
         PYTHONDONTWRITEBYTECODE: 1
         TIMEOUT: '600'
-      run: python -m pytest -n 4 --forked -q -p no:cacheprovider --timeout 900 -k "not test_prune_intermediate_layers_contract" tests --junitxml="$RUNNER_TEMP/junit.xml" || true
+      run: python -m pytest -n 3 --forked -q -p no:cacheprovider --timeout 900 -k "not test_prune_intermediate_layers_contract" tests --junitxml="$RUNNER_TEMP/junit.xml" || true
     - name: Unselected failures, each re-run alone twice
       env:
         PR: ${{ inputs.pr }}
