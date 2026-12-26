@@ -1,0 +1,71 @@
+name: Test impact
+
+# Records which code each test runs. On a pull request, the test_impact job in tests.yml then picks
+# the tests the change can reach, and the test jobs run only those. The first run records every
+# test; later pushes re-record only the tests a push affects.
+# Off with the repository variable TEST_IMPACT=off.
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+env:
+  OMP_NUM_THREADS: 1  # one thread per pytest-xdist worker
+  MKL_NUM_THREADS: 1
+
+permissions: {}
+
+concurrency:
+  # pushes take turns: each one updates the recording
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  record:
+    name: Record test coverage
+    if: github.repository == 'huggingface/pytorch-image-models' && vars.TEST_IMPACT != 'off'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: read
+      actions: write  # keeps the recording in the Actions cache, replacing the previous entry
+      id-token: write  # mint an OIDC token to exchange for a short-lived HF Hub token
+
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+    - name: Set up Python 3.14
+      uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v6
+      with:
+        python-version: '3.14'
+    - name: Install testing dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements-dev.txt pytest-cov
+    - name: Install torch
+      run: |
+        sudo sed -i 's/azure\.//' /etc/apt/sources.list
+        sudo apt update
+        sudo apt install -y libgoogle-perftools4t64
+        pip install --no-cache-dir torch==2.15.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+    - name: Install requirements
+      run: |
+        pip install -r requirements.txt
+    - name: Cache HF hub downloads
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ~/.cache/huggingface/hub
+        key: hf-hub-3.14-2.15.0-${{ github.run_id }}
+        restore-keys: hf-hub-3.14-2.15.0-
+    - name: Authenticate to HF hub (Trusted Publishers / OIDC)
+      run: |
+        if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then
+          echo "HF_OIDC_RESOURCE=rwightman" >> "$GITHUB_ENV"
+        fi
+    - name: Record test coverage
+      uses: FalkorDB/auryn-test-impact@a0f37fbd67ea97aae5ff4a347f7bccd04b30a547  # v1.11.0
+      env:
+        LD_PRELOAD: /usr/lib/x86_64-linux-gnu/libtcmalloc.so.4
+        TIMEOUT: 600  # the per-test timeouts in test_models.py, with room for the coverage tracer
+      with:
+        auryn-version: 1.9.9
+        runners: pytest
