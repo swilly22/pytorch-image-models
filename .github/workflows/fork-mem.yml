@@ -1,0 +1,45 @@
+name: FORK ONLY memory probe
+on:
+  workflow_dispatch:
+    inputs:
+      args:
+        default: -n 4
+      marker:
+        default: -m forward
+      cov:
+        default: 'true'
+run-name: mem ${{ inputs.args }} ${{ inputs.marker }} cov=${{ inputs.cov }}
+env:
+  OMP_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v6
+      with:
+        python-version: '3.14'
+    - name: Install
+      run: |
+        pip install -r requirements-dev.txt pytest-cov
+        sudo sed -i 's/azure\.//' /etc/apt/sources.list
+        sudo apt update
+        sudo apt install -y libgoogle-perftools4t64
+        pip install --no-cache-dir torch==2.15.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+        pip install -r requirements.txt
+    - name: Run with a memory log
+      env:
+        LD_PRELOAD: /usr/lib/x86_64-linux-gnu/libtcmalloc.so.4
+        COVERAGE_CORE: ctrace
+        TIMEOUT: '600'
+        COV: ${{ inputs.cov }}
+      run: |
+        free -m
+        ( while true; do echo "MEM $(date +%T) $(free -m | awk '/Mem:/{print "used="$3" avail="$7}') top: $(ps -eo rss,args --sort=-rss | sed -n 2,4p | awk '{printf "%dMB %s %s; ", $1/1024, $2, $NF}')"; sleep 20; done ) &
+        if [ "$COV" = true ]; then c="--cov=timm --cov-context=test --cov-report="; else c=""; fi
+        timeout 40m python -m pytest -q -p no:cacheprovider ${{ inputs.args }} ${{ inputs.marker }} $c tests 2>&1 | tail -5 || true
+        free -m
