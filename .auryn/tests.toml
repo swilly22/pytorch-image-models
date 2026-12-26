@@ -1,0 +1,7 @@
+# FORK base: one pytest runner, two workers (four run out of memory), each test forked
+[[runner]]
+name = "pytest"
+kind = "pytest"
+root = ""
+jobs = 2
+env = { PYTEST_ADDOPTS = "--forked" }

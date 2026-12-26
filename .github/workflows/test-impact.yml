@@ -76,4 +76,3 @@ jobs:
         PYTEST_ADDOPTS: --forked
       with:
         auryn-wheels: ${{ runner.temp }}/aw
-        runners: pytest
