@@ -54,7 +54,7 @@ jobs:
         PYTEST_ADDOPTS: --forked ${{ matrix.sel }}
         AURYN_HOME: ${{ runner.temp }}/ah
       run: |
-        rm -f .auryn/tests.toml
+        git update-index --skip-worktree .auryn/tests.toml && rm -f .auryn/tests.toml && git status --short
         "$RUNNER_TEMP/av/bin/auryn" coverage collect --path . --jobs ${{ matrix.jobs }} --save "$RUNNER_TEMP/shard-${{ matrix.name }}" 2>&1 | grep -v "coverage: " | tail -20
         ls -la "$RUNNER_TEMP/shard-${{ matrix.name }}"
     - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
@@ -83,7 +83,7 @@ jobs:
         AURYN_HOME: ${{ runner.temp }}/ah
         AURYN_GRAPH: swilly22__pytorch-image-models
       run: |
-        rm -f .auryn/tests.toml
+        git update-index --skip-worktree .auryn/tests.toml && rm -f .auryn/tests.toml && git status --short
         A="$RUNNER_TEMP/av/bin/auryn"
         $A ingest repo . --ref "$(git rev-parse HEAD)" --project-name pytorch-image-models --deep off --trigger manual 2>&1 | tail -3
         $A coverage collect --path . --merge "$RUNNER_TEMP/shards" 2>&1 | tail -10
