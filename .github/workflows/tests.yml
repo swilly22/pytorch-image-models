@@ -51,13 +51,19 @@ jobs:
         if grep -qF '[all tests]' <<< "$(git log -1 --format=%B HEAD^2)"; then
           echo "all=true" >> "$GITHUB_OUTPUT"
         fi
+    - name: FORK ONLY build Auryn wheels from feat/case-level-selection-1229
+      run: |
+        git clone -q https://github.com/FalkorDB/Auryn "$RUNNER_TEMP/auryn-src" && git -C "$RUNNER_TEMP/auryn-src" checkout -q 8e26f9262
+        pipx run uv build -q --wheel "$RUNNER_TEMP/auryn-src/packages/core" -o "$RUNNER_TEMP/aw"
+        pipx run uv build -q --wheel "$RUNNER_TEMP/auryn-src/packages/python" -o "$RUNNER_TEMP/aw"
+        ls "$RUNNER_TEMP/aw"
     - name: Select tests
       id: auryn
       if: steps.message.outputs.all != 'true'
       uses: FalkorDB/auryn-test-impact@a0f37fbd67ea97aae5ff4a347f7bccd04b30a547  # v1.11.0
       continue-on-error: true
       with:
-        auryn-version: 1.9.9
+        auryn-wheels: ${{ runner.temp }}/aw
         comment: false
     - name: Upload the selection
       if: steps.auryn.outputs.pytest-plugin-dir != ''

@@ -60,11 +60,20 @@ jobs:
         if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then
           echo "HF_OIDC_RESOURCE=rwightman" >> "$GITHUB_ENV"
         fi
+    - name: FORK ONLY build Auryn wheels from feat/case-level-selection-1229
+      run: |
+        git clone -q https://github.com/FalkorDB/Auryn "$RUNNER_TEMP/auryn-src" && git -C "$RUNNER_TEMP/auryn-src" checkout -q 8e26f9262
+        pipx run uv build -q --wheel "$RUNNER_TEMP/auryn-src/packages/core" -o "$RUNNER_TEMP/aw"
+        pipx run uv build -q --wheel "$RUNNER_TEMP/auryn-src/packages/python" -o "$RUNNER_TEMP/aw"
+        ls "$RUNNER_TEMP/aw"
     - name: Record test coverage
       uses: FalkorDB/auryn-test-impact@a0f37fbd67ea97aae5ff4a347f7bccd04b30a547  # v1.11.0
       env:
         LD_PRELOAD: /usr/lib/x86_64-linux-gnu/libtcmalloc.so.4
         TIMEOUT: 600  # the per-test timeouts in test_models.py, with room for the coverage tracer
+        # each test in a forked child, as in tests.yml: without it the pytest-xdist workers keep the
+        # memory of the models they built and run out of memory
+        PYTEST_ADDOPTS: --forked
       with:
-        auryn-version: 1.9.9
+        auryn-wheels: ${{ runner.temp }}/aw
         runners: pytest
