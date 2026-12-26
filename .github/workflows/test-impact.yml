@@ -6,7 +6,7 @@ name: Test impact
 # pushes re-record only the tests a push affects. Off with the repository variable TEST_IMPACT=off.
 on:
   push:
-    branches: [ main ]
+    branches: [ vmain ]
   workflow_dispatch:
 
 permissions: {}
@@ -19,9 +19,10 @@ concurrency:
 jobs:
   shard:
     name: Record ${{ matrix.name }}
-    if: github.repository == 'huggingface/pytorch-image-models' && vars.TEST_IMPACT != 'off'
+    if: github.repository == 'swilly22/pytorch-image-models' && vars.TEST_IMPACT != 'off'
     strategy:
       fail-fast: false
+      max-parallel: 5
       matrix:
         # together, every test tests.yml runs; the TorchScript tests where they run
         include:
@@ -42,7 +43,6 @@ jobs:
       MKL_NUM_THREADS: 1
     permissions:
       contents: read
-      id-token: write  # mint an OIDC token to exchange for a short-lived HF Hub token
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
@@ -80,6 +80,7 @@ jobs:
         TIMEOUT: 600  # the per-test timeouts in test_models.py, with room for the coverage tracer
       with:
         auryn-version: 1.9.12
+        default-branch: vmain
         shard: ${{ matrix.name }}
         # each test in a forked child, as in tests.yml: the workers would otherwise keep the memory
         # of every model they built; two at a time, as more run out of memory
@@ -98,5 +99,6 @@ jobs:
     - uses: FalkorDB/auryn-test-impact@bdf59e428336008b896a4e304d3229770fef0ed2  # v1.13.0
       with:
         auryn-version: 1.9.12
+        default-branch: vmain
         merge: true
         shards: 10
