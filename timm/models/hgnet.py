@@ -231,7 +231,7 @@ class StemV2(nn.Module):
         x2 = self.stem2a(x)
         x2 = F.pad(x2, (0, 1, 0, 1))
         x2 = self.stem2b(x2)
-        x = torch.cat([x1, x2], dim=1)
+        x = torch.cat((x1, x2), dim=1)
         x = self.stem3(x)
         x = self.stem4(x)
         return x
